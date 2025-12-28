@@ -1,0 +1,7 @@
+{
+  "/main/tasks/[taskId]/page": "app/main/tasks/[taskId]/page.js",
+  "/main/tasks/page": "app/main/tasks/page.js",
+  "/main/dashboard/page": "app/main/dashboard/page.js",
+  "/main/templates/page": "app/main/templates/page.js",
+  "/main/create-user/page": "app/main/create-user/page.js"
+}
